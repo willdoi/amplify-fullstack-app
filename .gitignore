@@ -1,0 +1,9 @@
+node_modules
+dist
+.amplify
+.env
+.DS_Store
+*.local
+.npm-cache
+.npmrc
+*.tsbuildinfo
