@@ -1,0 +1,12 @@
+{
+  // Backend settings for AWS Amplify Gen 3
+  "backend": {
+    "auth": {
+      "appName": "全栈笔记应用",
+      "emailAndPassword": {
+        "enabled": true,
+        "minPasswordLength": 8
+      }
+    }
+  }
+}
